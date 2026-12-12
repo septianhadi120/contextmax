@@ -1,0 +1,22 @@
+retry-start 2026-12-12 20:13:33 WIB
+Repository : django-rest-framework (local clone)
+Files      : 387 included, 202 skipped (binary extension: 139, binary content: 62, default-ignored dir: 1)
+Lines      : 101,041
+Bytes      : 4,835,074
+Est. tokens: ~1,323,228 (heuristic: chars/4, whole prompt)
+Sending ONE request to subq-savant-1.4 (~1,323,228 est. input tokens, whole repo, no chunking, streaming)...
+  streaming: 9s elapsed, 1 chunks, 0 report chars, 0 reasoning chars
+  streaming: 39s elapsed, 427 chunks, 0 report chars, 0 reasoning chars
+  streaming: 69s elapsed, 950 chunks, 0 report chars, 0 reasoning chars
+  streaming: 99s elapsed, 1349 chunks, 0 report chars, 0 reasoning chars
+  streaming: 129s elapsed, 1835 chunks, 0 report chars, 0 reasoning chars
+  streaming: 159s elapsed, 2276 chunks, 0 report chars, 0 reasoning chars
+  streaming: 190s elapsed, 2767 chunks, 0 report chars, 0 reasoning chars
+  streaming: 220s elapsed, 3193 chunks, 0 report chars, 0 reasoning chars
+  streaming: 250s elapsed, 3602 chunks, 0 report chars, 0 reasoning chars
+  streaming: 280s elapsed, 4097 chunks, 0 report chars, 0 reasoning chars
+  streaming: 310s elapsed, 4460 chunks, 2,895 report chars, 98,286 reasoning chars
+  streaming: 340s elapsed, 5041 chunks, 11,990 report chars, 98,286 reasoning chars
+  streaming: 370s elapsed, 5328 chunks, 19,146 report chars, 98,286 reasoning chars
+Done in 396.1s (finish_reason=stop). Usage: prompt 1670190, completion 26249, total 1696439 tokens. Estimated cost: ~$0.029831 at list price ($0.1/1M in, $0.5/1M out; promotions may make the actual charge lower).
+Report     : written to examples/big-audit-report.md
